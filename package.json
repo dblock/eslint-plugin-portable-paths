@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "picomatch": "^4.0.7",
-    "unicode-case-folding": "1.1.2"
+    "unicode-case-folding": "2.1.0"
   },
   "devDependencies": {
     "eslint": "^10.16.0"
