@@ -7,7 +7,7 @@
   },
   "devDependencies": {
     "eslint-plugin-portable-paths": "file:../..",
-    "oxlint": "1.90.0"
+    "oxlint": "1.96.0"
   },
   "engines": {
     "node": ">=22.18.0"
